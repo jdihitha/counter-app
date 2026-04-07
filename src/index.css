@@ -1,0 +1,83 @@
+:root {
+  --bg: #ffffff;
+  --text: #6b6375;
+  --text-strong: #08060d;
+  --primary: #6c5ce7;
+  --primary-light: rgba(108, 92, 231, 0.1);
+  --border: #e5e4e7;
+  --shadow: rgba(0, 0, 0, 0.1) 0 10px 20px;
+
+  font-family: system-ui, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171d;
+    --text: #9ca3af;
+    --text-strong: #f3f4f6;
+    --border: #2e303a;
+    --primary: #a78bfa;
+    --primary-light: rgba(167, 139, 250, 0.15);
+  }
+}
+
+/* Layout */
+body {
+  margin: 0;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  color: var(--text-strong);
+  margin-bottom: 20px;
+}
+
+/* Counter */
+.count {
+  font-size: 48px;
+  font-weight: 500;
+  color: var(--primary);
+  margin: 20px 0;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--primary-light);
+  color: var(--primary);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: var(--primary);
+  color: white;
+}
